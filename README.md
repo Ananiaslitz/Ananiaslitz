@@ -21,8 +21,6 @@
 
 | Project | Role | What it does |
 | :--- | :--- | :--- |
-| **[resilience4u](https://github.com/resilience4u)** | Creator & Maintainer | Open-source ecosystem delivering resilience patterns and observability tooling for modern PHP & distributed apps. |
-| **[Backly.cloud](https://backly.cloud)** | Founder & Architect | Multi-tenant loyalty & cashback SaaS engineered for zero-friction retail operations and immutable ledger accounting. |
 | **[Technical Writing](https://ananiaslitz.medium.com/)** | Author | Deep dives on system resilience, high-RPS PHP runtimes, and distributed architecture on Medium. |
 
 ---
@@ -40,10 +38,6 @@
 
 ### GitHub Activity
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ananiaslitz&show_icons=true&theme=onedark&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ananiaslitz&layout=compact&theme=onedark&hide_border=true" alt="Top Languages" />
-</p>
 <p align="center">
   <img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=Ananiaslitz&theme=onedark&hide_border=true" alt="GitHub Streak" />
 </p>
